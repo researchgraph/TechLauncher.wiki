@@ -39,7 +39,7 @@ Amir, Hao, Kun, Andy, Zhaolian
 <br>
 
 ###Agenda items
-* General plan is that over the rest of the project, every one will be involved in two dev tracks in parallel <br/>
+* General plan is that over the rest of the project, everyone will be involved in two dev tracks in parallel <br/>
 One for gesture development for LeapMotion <br/>
 One for extracting meaningful subgraphs from raw connection data
 * Install environment and get Gephi Virtual Control plugin run on all 3 OSs: Windows, Mac OS, Linux. <br/>
