@@ -10,6 +10,9 @@
 
 **Facilitator**:
 Amir, Hao, Kun, Andy, Zhaolian
+
+**Note Taker**:
+Hao
 <br>
 
 ###Agenda items
@@ -36,6 +39,9 @@ Plan is to make and release a software that everyone can download and use <br/>
 
 **Facilitator**:
 Amir, Hao, Kun, Andy, Zhaolian
+
+**Note Taker**:
+Hao
 <br>
 
 ###Agenda items
