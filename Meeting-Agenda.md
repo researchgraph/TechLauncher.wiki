@@ -89,7 +89,8 @@ Kun
     * Meeting Agenda
     * Installation Guide
     * Sample Data (TBA)
-* Finish the installation in Amir’s Ubuntu virtual machine, this Wednesday
+* Finish the installation in Amir’s Ubuntu virtual machine, this Wednesday<br/>
+[Hao, Zhaolian]
 * Swap data provider between Andy and Zhaolian 
 <br/>
 [Andy, Zhaolian]
