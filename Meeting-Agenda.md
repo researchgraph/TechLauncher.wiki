@@ -76,41 +76,41 @@ Kun
 * Review the codes to 
     * understand every line of the codes
 <br/> 
-[Everyone]
+[Everyone]<br/>
     * think about how to separate the codes to components
 <br/> 
-[Everyone]
+[Everyone]<br/>
 * Write a blogpost on visualisation research graph using Neo4j and Gephi 
  <br/>
-[Hao, Zhaolian]
-* Defination of the Wiki structure
+[Hao, Zhaolian]<br/>
+* Definition of the Wiki structure
 <br/>
-[Hao]
+[Hao]<br/>
     * Meeting Agenda
     * Installation Guide
     * Sample Data (TBA)
 * Finish the installation in Amir’s Ubuntu virtual machine, this Wednesday<br/>
-[Hao, Zhaolian]
+[Hao, Zhaolian]<br/>
 * Swap data provider between Andy and Zhaolian 
 <br/>
-[Andy, Zhaolian]
+[Andy, Zhaolian]<br/>
     * now Andy works on Sydney and Andy works on Cambridge
 * Arrange a meeting with NCI staff this week later or next week
  <br/>
-[Amir, Kun]
+[Amir, Kun]<br/>
 * Contact Uni Sydney developers
  <br/>
-[Amir, Andy]
+[Amir, Andy]<br/>
 * Preliminary plan for the first report in this semester
 <br/> 
-[Everyone] 
+[Everyone] <br/>
     * Information about the GitHub repositories
     * Summary of the project
     * Overview of the working component
     * Plan for this semester including discussion about domain graphs, export process to Gephi and LeapMotion extension
 * Preliminary plan for final presentation 
 <br/> 
-[Everyone] 
+[Everyone] <br/>
     * Introducing gestures
     * The contribution of each person
     * The work cooperated with four data provider
