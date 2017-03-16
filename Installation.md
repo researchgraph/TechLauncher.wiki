@@ -11,3 +11,7 @@ For now and for development purpose, you can run the source code in following st
 ```
 git clone git@github.com:researchgraph/TechLauncher-Gephi-Plugin.git
 ```
+* Download LeapMotion SDK
+```
+https://developer.leapmotion.com/sdk/v2
+```
