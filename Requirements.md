@@ -33,8 +33,6 @@ Graphics:  NVIDIA® GeForce® GTX 970 / AMD Radeon™ R9 equivalent or greater
 Sensor: Leap Motion
 
 
-_*Internet access may be required_
-
 ## Software Requirements
 
 * Java SDK 8
@@ -44,3 +42,4 @@ _*Internet access may be required_
 * Apache Maven 3.3 or above
 
 
+_*Internet access may be required_
