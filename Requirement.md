@@ -29,7 +29,8 @@ USB port: 3.0
 
 Graphics:  NVIDIA® GeForce® GTX 970 / AMD Radeon™ R9 equivalent or greater
 
-*Internet access may be required
+
+_*Internet access may be required_
 
 ## Dependencies
 Gephi 0.9.1
