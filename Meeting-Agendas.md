@@ -1,7 +1,7 @@
 ### Meeting Agendas for Research Graph TeachLauncher Team
 <br/>
 
-**Supervisor**: [Dr. Amir Aryani] (http://orcid.org/0000-0002-4259-9774)
+**Supervisor**: [Dr. Amir Aryani](http://orcid.org/0000-0002-4259-9774)
 <br/>
 **Tutor**: [Dr. Lynette Johns-Boast](https://researchers.anu.edu.au/researchers/johns-boast-l)
 <br/>
