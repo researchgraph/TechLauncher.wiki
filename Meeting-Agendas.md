@@ -1,6 +1,9 @@
 ### Meeting Agendas for Research Graph TeachLauncher Team
 <br/>
 
+**Supervisor**: Amir Aryani
+**Team Members**: Hao, Kun, Andy, Zhaolian
+
 ***
 **Type**: Client Meeting
 
