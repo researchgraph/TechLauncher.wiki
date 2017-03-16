@@ -35,11 +35,13 @@ Sensor: Leap Motion
 
 ## Software Requirements
 
-* Java SDK 8
+* [Gephi 0.9.1](https://gephi.org/)
 
-* LeapMotion Java SDK
+* [Java SE Development Kit 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
-* Apache Maven 3.3 or above
+* [Leap Motion Java SDK](https://developer.leapmotion.com/get-started)
+
+* [Apache Maven 3.3 or above](https://maven.apache.org/download.cgi)
 
 
 _*Internet access may be required_
