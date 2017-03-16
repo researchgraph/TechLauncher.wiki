@@ -36,9 +36,8 @@ Sensor: Leap Motion
 _*Internet access may be required_
 
 ## Software Requirements
-Gephi 0.9.1
 
-LeapMotion Java SDK (Windows, Mac OS or Linux)
+LeapMotion Java SDK
 
 Java SDK 8
 
