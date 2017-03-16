@@ -1,7 +1,9 @@
 ### Meeting Agendas for Research Graph TeachLauncher Team
 <br/>
 
-**Supervisor**: Amir Aryani
+**Supervisor**: Dr. Amir Aryani
+<br/>
+**Tutor**: Dr. Lynette Johns-Boast
 <br/>
 **Team Members**: Hao, Kun, Andy, Zhaolian
 
@@ -19,7 +21,7 @@ Amir, Hao, Kun, Andy, Zhaolian
 Hao
 <br>
 
-###Agenda items
+### Agenda items
 * Switch from Smartsheet to Github for project management <br/>
 [Everyone]
 * Integrate ZenHub for better management <br/>
@@ -48,7 +50,7 @@ Amir, Hao, Kun, Andy, Zhaolian
 Hao
 <br>
 
-###Agenda items
+### Agenda items
 * General plan is that over the rest of the project, everyone will be involved in two dev tracks in parallel <br/>
 One for gesture development for LeapMotion <br/>
 One for extracting meaningful subgraphs from raw connection data
