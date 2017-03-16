@@ -1,5 +1,5 @@
 ## Hardware Requirements
-### The minimum system requirements are:
+### _The minimum system requirements are:_
 
 Systems: Windows® 7+, Mac® OS X 10.7+ or Linux
 
@@ -15,7 +15,7 @@ Graphics: OpenGL 3D compatible graphic card or dedicated graphic card
 
 Sensor: Leap Motion
 
-### The recommended system requirements are:
+### _The recommended system requirements are:_
 
 Systems: Windows® 10, Mac® OS X 10.7
 
