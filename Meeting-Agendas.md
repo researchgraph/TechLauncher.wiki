@@ -1,4 +1,4 @@
-### This page contains Meeting Agendas for Research Graph TeachLauncher Team
+### Meeting Agendas for Research Graph TeachLauncher Team
 <br/>
 
 ***
