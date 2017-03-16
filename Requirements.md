@@ -1,6 +1,4 @@
-# Requirements
-
-## System Requirements
+## Hardware Requirements
 ### The minimum system requirements are:
 
 Systems: Windows® 7+, Mac® OS X 10.7+ or Linux
@@ -14,6 +12,8 @@ Disk Space: 500 MB
 USB port: 2.0
 
 Graphics: OpenGL 3D compatible graphic card or dedicated graphic card 
+
+Sensor: Leap Motion
 
 ### The recommended system requirements are:
 
@@ -30,9 +30,12 @@ USB port: 3.0
 Graphics:  NVIDIA® GeForce® GTX 970 / AMD Radeon™ R9 equivalent or greater
 
 
+Sensor: Leap Motion
+
+
 _*Internet access may be required_
 
-## Dependencies
+## Software Requirements
 Gephi 0.9.1
 
 LeapMotion Java SDK (Windows, Mac OS or Linux)
