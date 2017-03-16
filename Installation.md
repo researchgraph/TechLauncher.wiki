@@ -27,7 +27,7 @@ mvn org.apache.maven.plugins:maven-install-plugin:2.3.1:install-file \
 _* run as a single command in CLI, replace PATH_TO_JAR with the path to LeapJava.jar downloaded from second step_
 
 ### Add LeapMotion SDK to JVM lib
-Copy corresponding contents to JVM lib
+Copy corresponding SDK contents to JVM lib
 ```
 * Windows
 x86 or x64 folder - C:\Program Files\Java\jdk1.8.0_121\jre\lib
@@ -36,7 +36,7 @@ LeapJava.jar libLeapJava.dylib libLeap.dylib - /Library/Java/JavaVirtualMachines
 * Linux
 LeapJava.jar libLeapJava.dylib libLeap.dylib - /usr/lib/jvm/java-8-openjdk-amd64/jre/lib
 ```
-_* replace jdk path with your actual installed path
+_* replace jdk path with your actual installed path_
 
 ### Build the project
 ```
