@@ -5,7 +5,7 @@
 <br/>
 **Tutor**: Dr. Lynette Johns-Boast
 <br/>
-**Team Members**: Hao, Kun, Andy, Zhaolian
+**Team Members**: [Hao](http://www.zengineerhao.com), Kun, Andy, Zhaolian
 
 ***
 **Type**: Client Meeting
