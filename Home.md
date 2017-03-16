@@ -5,7 +5,7 @@ You can check our team meeting agendas, installation guidance and sample data fo
 
 * [[Introduction]]
 
-* [[Requirement]]
+* [[Requirements]]
 
 * [[Installation]]
 
@@ -15,4 +15,4 @@ You can check our team meeting agendas, installation guidance and sample data fo
 
 * [[Resources]]
 
-* [[Meeting Agenda]]
+* [[Meeting Agendas]]
