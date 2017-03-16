@@ -6,7 +6,7 @@ For now and for development purpose, you can run the source code in following st
 
 ## Steps
 
-* Clone the Repo
+### * Clone the Repo
 
 ```
 git clone git@github.com:researchgraph/TechLauncher-Gephi-Plugin.git
@@ -24,6 +24,6 @@ mvn org.apache.maven.plugins:maven-install-plugin:2.3.1:install-file \
  -DgroupId=com.leapmotion.leap -DartifactId=leapMotion \
  -Dversion=1.0.0 -Dpackaging=jar
 ```
-_run as a single command in CUI, replace PATH_TO_JAR with the path to LeapJava.jar downloaded from second step_
+_*run as a single command in CUI, replace PATH_TO_JAR with the path to LeapJava.jar downloaded from second step_
 
 * Add LeapMotion SDK to JVM lib
