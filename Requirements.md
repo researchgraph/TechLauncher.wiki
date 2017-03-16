@@ -37,9 +37,9 @@ _*Internet access may be required_
 
 ## Software Requirements
 
-LeapMotion Java SDK
-
 Java SDK 8
+
+LeapMotion Java SDK
 
 Apache Maven 3.3 or above
 
