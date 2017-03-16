@@ -6,7 +6,7 @@ For now and for development purpose, you can run the source code in following st
 
 ## Steps
 
-### * Clone the Repo
+###* Clone the Repo
 
 ```
 git clone git@github.com:researchgraph/TechLauncher-Gephi-Plugin.git
