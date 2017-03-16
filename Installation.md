@@ -2,6 +2,7 @@
 Virtual Control for Research Graph is in the form of a plugin for [Gephi](https://gephi.org/).<br/>
 After we publish it, you can directly download from Gephi Plugins Market.<br/>
 For now and for development purpose, you can run the source code in following steps.
+_* Project support Windows/MacOS/Linux, not running in virtual machine due to OpenGL issue._
 
 
 ## Steps
