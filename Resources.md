@@ -18,6 +18,8 @@ This project is built with Maven, version 3.3 or above.
 ## Project Management
 * [Agile software development](https://en.wikipedia.org/wiki/Agile_software_development):<br>
 Research Graph team use agile software development methodology in this project.
+[ZenHub](https://www.zenhub.com/):<br>
+ZenHub is a powerful tool which turns GitHub into a robust project management platform. Research Graph team use ZenHub to manage this project and team members' tasks.
 * [Smartsheet](https://app.smartsheet.com):<br>
 Research Graph team use smartsheet to manage this project and team members' tasks. Smartsheet supports assign tasks, track project progress, manage calendars, share documents and manage other work.
 
