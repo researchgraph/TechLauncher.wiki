@@ -15,4 +15,4 @@ You can check our team meeting agendas, installation guidance and sample data fo
 
 * [[Resources]]
 
-* [[Meeting Agendas]]
+* [[Meeting Minutes]]
