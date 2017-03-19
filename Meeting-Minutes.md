@@ -1,4 +1,4 @@
-### Meeting Agendas for Research Graph TeachLauncher Team
+### Meeting Minutes for Research Graph TeachLauncher Team
 <br/>
 
 **Supervisor**: [Dr. Amir Aryani](http://orcid.org/0000-0002-4259-9774)
