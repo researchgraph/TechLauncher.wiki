@@ -31,7 +31,7 @@ _*run as a single command in CLI, replace PATH_TO_JAR with the path to LeapJava.
 Copy corresponding SDK contents to JVM lib
 ```
 * Windows
-x86 or x64 folder - C:\Program Files\Java\jdk1.8.0_121\jre\lib
+all files in x86 or x64 folder - Windows\System32
 * MacOS
 LeapJava.jar libLeapJava.dylib libLeap.dylib - /Library/Java/JavaVirtualMachines/jdk1.8.0_121.jdk/Contents/Home/jre/lib
 * Linux
