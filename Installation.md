@@ -35,7 +35,8 @@ all files in x86 or x64 folder - Windows\System32
 * MacOS
 LeapJava.jar libLeapJava.dylib libLeap.dylib - /Library/Java/JavaVirtualMachines/jdk1.8.0_121.jdk/Contents/Home/jre/lib
 * Linux
-LeapJava.jar libLeapJava.dylib libLeap.dylib - /usr/lib/jvm/java-8-openjdk-amd64/jre/lib
+LeapJava.jar - /usr/lib/jvm/java-8-openjdk-amd64/jre/lib
+/x64/*.so or /x86/*.so - /usr/lib
 ```
 _*replace jdk path with your actual installed path_
 
