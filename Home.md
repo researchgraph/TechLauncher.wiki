@@ -15,4 +15,6 @@ You can check our team meeting agendas, installation guidance and sample data fo
 
 * [[Resources]]
 
+* [[Risk Management]]
+
 * [[Meeting Minutes]]
