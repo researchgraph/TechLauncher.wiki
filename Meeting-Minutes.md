@@ -20,10 +20,13 @@ Lynette, Andy, Hao, Kun, Zhaolian, Observers
 **Note Taker**:
 Zhaolian
 <br>
-|     | Group Member | Lynette  | Todo List/Decisions/Notes |
-| ---- |:------------| :-------- | :------------------------- |
-|Warmup|    |Go around all members||
-|------|
+
+
+| Tables   | Group Members | Lynette|Todo List/Decisions/Notes|
+|----------|-------------|------|--------------------------|
+| Warmup |   | Go around all members | |
+| Progress Updates |**Kun’s meeting with NCI**: <ul><li>Specify tasks on both side</li><li>Get the data and import</li><li>Set next meeting goal</li></ul> |   $12 |
+| col 3 is | right-aligned |    $1 |
 
 
 ### Agenda items
