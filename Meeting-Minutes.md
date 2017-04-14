@@ -20,6 +20,13 @@ Lynette, Andy, Hao, Kun, Zhaolian, Observers
 **Note Taker**:
 Zhaolian
 <br>
+|     | Group Member | Lynette  | Todo List/Decisions/Notes |
+| ---- |:------------| :-------- | :------------------------- |
+|Warmup|    |Go around all members||
+|------|
+
+
+### Agenda items
 
 ***
 **Type**: Client Meeting
