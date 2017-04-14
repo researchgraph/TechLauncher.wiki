@@ -22,11 +22,11 @@ Zhaolian
 <br>
 
 
-| Tables   | Group Members | Lynette|Todo List/Decisions/Notes|
+| Tables   |Group Members| Lynette|Todo List/Decisions/Notes|
 |----------|-------------|------|--------------------------|
 | Warmup |   | Go around all members | |
-| Progress Updates |**Kun’s meeting with NCI**: <ul><li>Specify tasks on both side</li><li>Get the data and import</li><li>Set next meeting goal</li></ul> | **Advise:**<ul><li>Meeting minutes must be meaningful, making decisions rather than just report information.</li><li>Capture conflict views.</li><li>Send the meeting notes back to customer</li><li>Make a next meeting check list</li><ul> |Send this Meeting Agenda back to Lynette and all observers.|
-| |**Hao/Zhaolian’s task:**<ul><li>Introduce the pipeline with Jenkins:Github→Jenkins→AWS Cambridge→exported data</li><li>Script export graphml from AWS neo4j format</li><li>Jenkins’ server auto compile</li></ul> | **Questions raised:**<ul><li>Who suggest Jenkins?</li><li>Why use it, how do you make the decisions?</li></ul> |
+| Progress Updates |**Kun’s meeting with NCI:** <ul><li>Specify tasks on both side</li><li>Get the data and import</li><li>Set next meeting goal</li></ul> | **Advise:**<ul><li>Meeting minutes must be meaningful, making decisions rather than just report information.</li><li>Capture conflict views.</li><li>Send the meeting notes back to customer</li><li>Make a next meeting check list</li><ul> |Send this Meeting Agenda back to Lynette and all observers.|
+| |**Hao/Zhaolian’s task:**<ul><li>Introduce the pipeline with Jenkins: Github → Jenkins →AWS Cambridge→exported data</li><li>Script export graphml from AWS neo4j format</li><li>Jenkins’ server auto compile</li></ul> | **Questions raised:**<ul><li>Who suggest Jenkins?</li><li>Why use it, how do you make the decisions?</li></ul> |
 
 
 ### Agenda items
