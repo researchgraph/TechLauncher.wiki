@@ -8,6 +8,20 @@
 **Team Members**: [Hao](http://www.zengineerhao.com), [Kun](http://researchgraph.org/collaborators/kun-wang/), [Andy](http://researchgraph.org/collaborators/andy-xiang/), [Zhaolian](http://researchgraph.org/collaborators/zhaolian-zhou/)
 
 ***
+**Type**: Tutor Meeting
+
+**Date**: 31-03-2017
+
+**Time**: Fri 1:00 p.m.
+
+**Facilitator**:
+Lynette, Andy, Hao, Kun, Zhaolian, Observers
+
+**Note Taker**:
+Zhaolian
+<br>
+
+***
 **Type**: Client Meeting
 
 **Date**: 13-03-2017
