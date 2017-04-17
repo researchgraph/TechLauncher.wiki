@@ -22,7 +22,7 @@ Risk: The latest Gephi is not always so stable on Mac machine
 Level: Medium
 
 Plan: 
-* Try to figure out the reason and solve it
+* Figure out the reason and solve this problem
 * Before we can solve this problem, downgrade Gephi to an old version, which is more stable than the latest one.
 
 Current Solution: Downgrade Gephi to an old version
