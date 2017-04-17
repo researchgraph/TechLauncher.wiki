@@ -1,5 +1,5 @@
 ## Brief
-This section contains some of the challenges we came across as well as potential solutions we thought of. It acts as a support for infrastructures we use and fall back/suggestions if part of the framework need to be changed in the future.
+This section contains some of the challenges we came across as well as potential solutions we thought of. It acts as a support for infrastructures we use and fall back/suggestions if part of the framework needs to be changed in the future.
  
 ## Risks Log
 Task: Upload exported .graphml produced by Jenkins to AWS S3
@@ -13,6 +13,19 @@ Plan: Like the export from Neo4j to Gephi issue we had before, we prepared two a
 * Use AWS bash support to upload file to S3 through Jenkins by executing certain bash script
 
 Current Solution: Bash script is easier and worked for us, we are currently using bash script for upload to S3
+ 
+---
+Task: Achieve compatibility across different operating systems 
+
+Risk: The latest Gephi is not always so stable on Mac machine
+
+Level: Medium
+
+Plan: 
+* Try to figure out the reason and solve it
+* Before we can solve this problem, downgrade Gephi to an old version, which is more stable than the latest one.
+
+Current Solution: Downgrade Gephi to an old version
  
 ---
  
