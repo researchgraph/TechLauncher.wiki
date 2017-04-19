@@ -29,3 +29,23 @@ Current Solution: Downgrade Gephi to an old version
  
 ---
  
+Task: Make more Gephi features controlled by LeapMotion gesutres 
+
+Risk: Gephi source code does not provide detailed documentation or APIs.
+
+Level: Medium
+
+Plan: 
+* Investigate APIs provided Gephi Java Toolkit  (https://gephi.org/toolkit/)
+
+Current Solution: Learn Gephi Java Toolkit and Gephi source code.
+
+---
+
+Task: Demonstrate .graphml file in Gephi
+
+Risk: No meaningful data presented
+
+Level: High
+
+Current Solution: Reworked the query and re-exported all the Neo4j databases.
