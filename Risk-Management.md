@@ -27,22 +27,10 @@ Plan:
 
 Current Solution: Downgrade Gephi to an old version
  
----
- 
-Task:  
-
-Risk: 
-
-Level: Medium
-
-Plan: 
-* Investigate APIs provided Gephi Java Toolkit  (https://gephi.org/toolkit/)
-
-Current Solution: Learn Gephi Java Toolkit and Gephi source code.
-
 
 ## Risk Register
 | # | Task | Threat|Consequence |Pre-Li| Pre-Se | Pre-Re| Risk Mitigation Program (RMP) | Post-Li | Post-Se | Post-Re|
-|-|---|----|------|-------|-----|------|---|----|---|----|
-|R01|Demonstrate .graphml file in Gephi| No meaningful data presented | |M|H|H||Reworked the query and re-exported all the Neo4j databases.|
-|R02|Make more Gephi features controlled by LeapMotion gesutres|Gephi source code does not provide detailed documentation or APIs.
+|-|---|----|----|--|--|--|--------|----|---|----|
+|R01|Demonstrate .graphml file in Gephi| No meaningful data presented ||M|H|H|Reworked the query and re-exported all the Neo4j databases.|
+|R02|Make more Gephi features controlled by LeapMotion gesutres|Gephi source code does not provide detailed documentation or APIs.||M|M|M|* Investigate APIs provided Gephi Java Toolkit  (https://gephi.org/toolkit/) Current Solution: Learn Gephi Java Toolkit and Gephi source code.
+|R03|Achieve compatibility across different operating systems|The latest Gephi is not always so stable on Mac machine||M|M|M|<ul><li>Figure out the reason and solve this problem</li><li>Before we can solve this problem, downgrade Gephi to an old version, which is more stable than the latest one</li><li>Current Solution: Downgrade Gephi to an old version</li></ul>|
