@@ -49,3 +49,8 @@ Risk: No meaningful data presented
 Level: High
 
 Current Solution: Reworked the query and re-exported all the Neo4j databases.
+
+## Risk Register
+| # | Task | Threat | Pre-Li | Consequence | Pre-Se | Pre-Re| Risk Mitigation Program (RMP) | Post-Li | Post-Se | Post-Re|
+|-|---|----|------|-------|-----|------|---|----|---|----|
+|R01|Demonstrate .graphml file in Gephi| No meaningful data presented | 
