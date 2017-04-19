@@ -42,7 +42,7 @@ Current Solution: Learn Gephi Java Toolkit and Gephi source code.
 
 
 ## Risk Register
-| # | Task | Threat | Pre-Li | Consequence | Pre-Se | Pre-Re| Risk Mitigation Program (RMP) | Post-Li | Post-Se | Post-Re|
+| # | Task | Threat|Consequence |Pre-Li| Pre-Se | Pre-Re| Risk Mitigation Program (RMP) | Post-Li | Post-Se | Post-Re|
 |-|---|----|------|-------|-----|------|---|----|---|----|
-|R01|Demonstrate .graphml file in Gephi| No meaningful data presented | H |Reworked the query and re-exported all the Neo4j databases.|Gephi source code does not provide detailed documentation or APIs.| M |
-|R02|Make more Gephi features controlled by LeapMotion gesutres|
+|R01|Demonstrate .graphml file in Gephi| No meaningful data presented | |M|H|H||Reworked the query and re-exported all the Neo4j databases.|
+|R02|Make more Gephi features controlled by LeapMotion gesutres|Gephi source code does not provide detailed documentation or APIs.
