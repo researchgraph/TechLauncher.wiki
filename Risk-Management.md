@@ -14,23 +14,10 @@ Plan: Like the export from Neo4j to Gephi issue we had before, we prepared two a
 
 Current Solution: Bash script is easier and worked for us, we are currently using bash script for upload to S3
  
----
-Task: Achieve compatibility across different operating systems 
-
-Risk: The latest Gephi is not always so stable on Mac machine
-
-Level: Medium
-
-Plan: 
-* Figure out the reason and solve this problem
-* Before we can solve this problem, downgrade Gephi to an old version, which is more stable than the latest one.
-
-Current Solution: Downgrade Gephi to an old version
- 
-
 ## Risk Register
-| # | Task | Threat|Consequence |Pre-Li| Pre-Se | Pre-Re| Risk Mitigation Program (RMP) | Post-Li | Post-Se | Post-Re|
+| # | Task | Threat|Consequence|Pre-Li| Pre-Se | Pre-Re| RiskMitigationProgram(RMP) | Post-Li | Post-Se | Post-Re|
 |-|---|----|----|--|--|--|--------|----|---|----|
 |R01|Demonstrate .graphml file in Gephi| No meaningful data presented ||M|H|H|Reworked the query and re-exported all the Neo4j databases.|
 |R02|Make more Gephi features controlled by LeapMotion gesutres|Gephi source code does not provide detailed documentation or APIs.||M|M|M|* Investigate APIs provided Gephi Java Toolkit  (https://gephi.org/toolkit/) Current Solution: Learn Gephi Java Toolkit and Gephi source code.
 |R03|Achieve compatibility across different operating systems|The latest Gephi is not always so stable on Mac machine||M|M|M|<ul><li>Figure out the reason and solve this problem</li><li>Before we can solve this problem, downgrade Gephi to an old version, which is more stable than the latest one</li><li>Current Solution: Downgrade Gephi to an old version</li></ul>|
+|R04|Upload exported .graphml produced by Jenkins to AWS S3| AWS does not provide direct linkage from S3 to Jenkins| |M|M|M|Plan: Like the export from Neo4j to Gephi issue we had before, we prepared two alternative solutions for the problem<ul><li>Use Jenkins plugin to upload files to S3 ([Opensource plugin](https://github.com/jenkinsci/s3-plugin))</li><li>Use AWS bash support to upload file to S3 through Jenkins by executing certain bash script</li></ul>Current Solution: Bash script is easier and worked for us, we are currently using bash script for upload to S3|
