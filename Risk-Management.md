@@ -29,9 +29,9 @@ Current Solution: Downgrade Gephi to an old version
  
 ---
  
-Task: Make more Gephi features controlled by LeapMotion gesutres 
+Task:  
 
-Risk: Gephi source code does not provide detailed documentation or APIs.
+Risk: 
 
 Level: Medium
 
@@ -40,17 +40,9 @@ Plan:
 
 Current Solution: Learn Gephi Java Toolkit and Gephi source code.
 
----
-
-Task: Demonstrate .graphml file in Gephi
-
-Risk: No meaningful data presented
-
-Level: High
-
-Current Solution: Reworked the query and re-exported all the Neo4j databases.
 
 ## Risk Register
 | # | Task | Threat | Pre-Li | Consequence | Pre-Se | Pre-Re| Risk Mitigation Program (RMP) | Post-Li | Post-Se | Post-Re|
 |-|---|----|------|-------|-----|------|---|----|---|----|
-|R01|Demonstrate .graphml file in Gephi| No meaningful data presented | 
+|R01|Demonstrate .graphml file in Gephi| M | No meaningful data presented | H | H |Reworked the query and re-exported all the Neo4j databases.|Gephi source code does not provide detailed documentation or APIs.| M |
+|R02|Make more Gephi features controlled by LeapMotion gesutres|
