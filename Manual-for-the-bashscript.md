@@ -1,0 +1,1 @@
+This is a manual for the bashscript. In this manual, each line of the bashscript will be detailed explained, so when new partners join this team, or there are some new user, they can quickly understand the bashscript and get ready to work on this project.
