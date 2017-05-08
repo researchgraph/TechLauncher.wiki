@@ -19,4 +19,4 @@ You can check our team meeting agendas, installation guidance and sample data fo
 
 * [[Meeting Minutes]]
 
-*[Manual for the bashscript](https://github.com/researchgraph/TechLauncher/wiki/Manual-for-the-bashscript)
+* [Manual for the bashscript](https://github.com/researchgraph/TechLauncher/wiki/Manual-for-the-bashscript)
