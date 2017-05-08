@@ -18,3 +18,5 @@ You can check our team meeting agendas, installation guidance and sample data fo
 * [[Risk Management]]
 
 * [[Meeting Minutes]]
+
+*[Manual for the bashscript](https://github.com/researchgraph/TechLauncher/wiki/Manual-for-the-bashscript)
