@@ -8,6 +8,7 @@ This specific section severs risks at finalising stage. Severity levels are dete
 |-|--|--------|--------|--|--|--|------------|
 |R01| Hao |Package Gephi&Plugin into executable file|Since the program(source code) depends on LeapMotion libraries, may or may not be able to compile into a single executable|L|M|L|Dr. Amir suggest making it a maven project which should compile and include every dependency in to an executable. It's a matter of getting familiar with Maven, risk is identified as low.|
 |R02| Hao |Publish Virtual Control Plugin to Gephi market|Need to create PR on Gephi github repo for community review|H|L|L|It is not very likely to publish it on market by the end of the project, PR review requires time and the project is not now actively managed. It is not critical to our project core value since it is contributing as more as possible to community. So identified as highly likely but low impact risk.|
+|R03| Andy |Filters For Different Research Graph|Filters existed in the Gephitoolkits Java code only applied for Sydney ORCID Cambridge NCI Graphs |L|L|L|For continuing working on minimizing the Research Graph database, we may need more filters to implement in code. Due to the time limits, we cannot add all the toolkit filters code into our program, Since the Gephi toolkit API are well documented, we may just simply write another wiki for our own code on how to add filters by user-selves .|
 
 ## Risk Register for Progress
 | # | Task | Threat|Consequence|Pre-Li| Pre-Se | Pre-Re| RiskMitigationProgram(RMP) |
