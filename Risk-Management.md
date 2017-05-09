@@ -10,8 +10,8 @@ This specific section severs risks at finalising stage. Severity levels are dete
 |R02| Hao |Publish Virtual Control Plugin to Gephi market|Need to create PR on Gephi github repo for community review|H|L|L|It is not very likely to publish it on market by the end of the project, PR review requires time and the project is not now actively managed. It is not critical to our project core value since it is contributing as more as possible to community. So identified as highly likely but low impact risk.|
 
 ## Risk Register for Progress
-| # | Task | Threat|Consequence|Pre-Li| Pre-Se | Pre-Re| RiskMitigationProgram(RMP) | Post-Li | Post-Se | Post-Re|
-|-|---|----|----|--|--|--|--------|----|---|----|
+| # | Task | Threat|Consequence|Pre-Li| Pre-Se | Pre-Re| RiskMitigationProgram(RMP) |
+|-|---|----|----|--|--|--|--------|
 |R01|Demonstrate .graphml file in Gephi| No meaningful data presented ||M|H|H|Reworked the query and re-exported all the Neo4j databases.|
 |R02|Make more Gephi features controlled by LeapMotion gesutres|Gephi source code does not provide detailed documentation or APIs.||M|M|M|* Investigate APIs provided Gephi Java Toolkit  (https://gephi.org/toolkit/) Current Solution: Learn Gephi Java Toolkit and Gephi source code.
 |R03|Achieve compatibility across different operating systems|The latest Gephi is not always so stable on Mac machine||M|M|M|<ul><li>Figure out the reason and solve this problem</li><li>Before we can solve this problem, downgrade Gephi to an old version, which is more stable than the latest one</li><li>Current Solution: Downgrade Gephi to an old version</li></ul>|
