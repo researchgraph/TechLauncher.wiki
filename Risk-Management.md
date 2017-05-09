@@ -4,9 +4,9 @@ This section contains some of the challenges we came across as well as potential
 ## Risk Register for Packaging
 This specific section severs risks at finalising stage. Severity levels are determined with Dr. Amir in meeting on 08/05/2017.
 
-| # | Task | Challenge & Threat | Pre-Li | Pre-Se | Pre-Re | RiskMitigationProgram(RMP) |
-|-|----|----|--|--|--|--------|
-|R01|Package Gephi&Plugin into executable file|Since the program(source code) depends on LeapMotion libraries, may or may not be able to compile into a single executable.|L|M|L|Dr. Amir suggest making it a maven project which should compile and include every dependency in to an executable. It's a matter of getting familiar with Maven, risk is identified as low.|
+| # | Task | Stakeholder | Challenge & Threat | Pre-Li | Pre-Se | Pre-Re | RiskMitigationProgram(RMP) |
+|-|---|------|------|--|--|--|---------|
+|R01|Hao|Package Gephi&Plugin into executable file|Since the program(source code) depends on LeapMotion libraries, may or may not be able to compile into a single executable.|L|M|L|Dr. Amir suggest making it a maven project which should compile and include every dependency in to an executable. It's a matter of getting familiar with Maven, risk is identified as low.|
 
 ## Risk Register for Progress
 | # | Task | Threat|Consequence|Pre-Li| Pre-Se | Pre-Re| RiskMitigationProgram(RMP) | Post-Li | Post-Se | Post-Re|
