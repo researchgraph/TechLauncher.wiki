@@ -1,7 +1,11 @@
 ## Brief
 This section contains some of the challenges we came across as well as potential solutions we thought of. It acts as a support for infrastructures we use and fall back/suggestions if part of the framework needs to be changed in the future.
 
-## Risk Register
+## Risk Register for Packaging
+| # | Task | Threat|Consequence|Pre-Li| Pre-Se | Pre-Re| RiskMitigationProgram(RMP) | Post-Li | Post-Se | Post-Re|
+|-|---|----|----|--|--|--|--------|----|---|----|
+
+## Risk Register for Progress
 | # | Task | Threat|Consequence|Pre-Li| Pre-Se | Pre-Re| RiskMitigationProgram(RMP) | Post-Li | Post-Se | Post-Re|
 |-|---|----|----|--|--|--|--------|----|---|----|
 |R01|Demonstrate .graphml file in Gephi| No meaningful data presented ||M|H|H|Reworked the query and re-exported all the Neo4j databases.|
