@@ -15,7 +15,7 @@
 **Time**: Fri 1:00 p.m.
 
 **Facilitator**:
-Lynette, Andy, Hao, Kun, Zhaolian, Observers
+Andy, Hao, Kun, Zhaolian, Lynette, Observers
 
 **Note Taker**:
 Zhaolian
