@@ -6,8 +6,8 @@ _*Project support Windows/MacOS/Linux, not running in virtual machine due to Ope
 
 
 ## Download
-You can directly download our released executable for Windows/MacOS/Linux from
-[Releases](https://github.com/researchgraph/TechLauncher-Gephi-Plugin/tree/master/Release)
+You can directly download our released executable for Windows/MacOS/Linux from<br/>
+[Releases](https://github.com/researchgraph/TechLauncher-Gephi-Plugin/tree/master/Release)<br/>
 Or alternatively you can clone and build the source code following instructions below.
 
 ## Steps for build
