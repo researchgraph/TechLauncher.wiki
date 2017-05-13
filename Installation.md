@@ -5,7 +5,12 @@ For now and for development purpose, you can run the source code in following st
 _*Project support Windows/MacOS/Linux, not running in virtual machine due to OpenGL issue._
 
 
-## Steps
+## Download
+You can directly download our released executable for Windows/MacOS/Linux from
+[Releases](https://github.com/researchgraph/TechLauncher-Gephi-Plugin/tree/master/Release)
+Or alternatively you can clone and build the source code following instructions below.
+
+## Steps for build
 
 ### Clone the Repo
 
